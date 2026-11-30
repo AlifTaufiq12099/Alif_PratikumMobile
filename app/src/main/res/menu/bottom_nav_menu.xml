@@ -16,5 +16,10 @@
     <item
         android:id="@+id/notes"
         android:icon="@drawable/ic_notes"
-        android:title="More" />
+        android:title="Note" />
+
+    <item
+        android:id="@+id/buku"
+        android:icon="@drawable/ic_buku"
+        android:title="Buku" />
 </menu>
